@@ -7,12 +7,95 @@
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<style>
-			/* Keeps images responsive and balanced across cards without horizontal overflow */
+			/* Green and black palette with white text */
+			body,
+			#wrapper {
+				background-color: #060d09 !important;
+				color: #ffffff !important;
+			}
+
+			#intro {
+				background-color: #060d09 !important;
+				color: #ffffff !important;
+			}
+
+			#header,
+			#nav,
+			#main,
+			#footer,
+			#copyright,
+			#main > .post,
+			#main > .posts > * {
+				background-color: #0b1610 !important;
+				color: #ffffff !important;
+				border-color: #16422b !important;
+			}
+
+			#nav {
+				background-color: #091d13 !important;
+				border-top: 1px solid #1e5c3c !important;
+				border-bottom: 1px solid #1e5c3c !important;
+			}
+
+			#nav ul.links li.active {
+				background-color: #145332 !important;
+			}
+
+			#nav ul.links li a,
+			#header a.logo,
+			#main h1, #main h2, #main h3, #main h4, #main h5, #main h6,
+			#main p, #main label,
+			#footer h1, #footer h2, #footer h3, #footer p, #footer a,
+			#copyright, #copyright a {
+				color: #ffffff !important;
+			}
+
+			#main a:hover,
+			#header a.logo:hover,
+			#nav ul.links li a:hover,
+			#footer a:hover {
+				color: #4ade80 !important;
+			}
+
+			.button,
+			input[type="submit"],
+			input[type="reset"],
+			input[type="button"] {
+				background-color: #145332 !important;
+				color: #ffffff !important;
+				box-shadow: inset 0 0 0 2px #22c55e !important;
+			}
+
+			.button:hover,
+			input[type="submit"]:hover,
+			input[type="reset"]:hover,
+			input[type="button"]:hover {
+				background-color: #166534 !important;
+				color: #ffffff !important;
+				box-shadow: inset 0 0 0 2px #4ade80 !important;
+			}
+
+			.pagination a.page.active {
+				background-color: #145332 !important;
+				color: #ffffff !important;
+				border-color: #22c55e !important;
+			}
+
+			.pagination a.page,
+			.pagination a.next,
+			.pagination a.previous {
+				background-color: #0b1610 !important;
+				color: #ffffff !important;
+				border-color: #16422b !important;
+			}
+
+			/* Responsive images inside cards */
 			#main .image.fit img {
 				width: 100%;
 				height: 240px;
 				object-fit: cover;
 			}
+
 			#main .image.main img {
 				width: 100%;
 				max-width: 900px;
@@ -80,7 +163,7 @@
 									<a href="https://github.com/ogumbaiyke/Account-Sales-Dataset-/blob/main/README.md" class="image fit">
 										<img src="images/excel_image1.jpg" alt="Calculate and analyze using Excel" />
 									</a>
-									<p>Working with data effectively starts with knowing how to move through a spreadsheet, recognize potential issues, and make important information easier to identify. In this task, I practiced efficient Excel techniques while exploring a dataset for missing information, errors, unusual values, and patterns, then used conditional formatting to highlight key data traits.</p>
+									<p>Working with data effectively starts with knowing how to move through a spreadsheet, recognize potential issues, and making important information easier to identify. In this task, I practiced efficient Excel techniques while exploring a dataset for missing information, errors, unusual values, and patterns, then used conditional formatting to highlight key data traits.</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/ogumbaiyke/Account-Sales-Dataset-/blob/main/README.md" class="button">View Project</a></li>
 									</ul>
@@ -120,7 +203,7 @@
 									<a href="https://github.com/ogumbaiyke/Python-Mini-Project1" class="image fit">
 										<img src="images/Python_image3.jpg" alt="Working with Python Mini Project" />
 									</a>
-									<p>A set of questions are provided in this project designed for practice and implementation of Python data structures, loops, if statements, list comprehensions, and lambda functions. Each question includes the beginning of the code and expected output, and the task is to complete the missing parts.</p>
+									<p>A set of questions are provided in this project designed for practice and implementation of Python data structures, loops, if statements, list comprehensions, and lambda functions. Each question includes the beginning of the code and the expected output, and the task is to complete the missing parts.</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/ogumbaiyke/Python-Mini-Project1" class="button">View Project</a></li>
 									</ul>
@@ -142,85 +225,4 @@
 
 								<article>
 									<header>
-										<h2><a href="https://github.com/ogumbaiyke/Building-a-Power-BI-Dashboard-with-the-Health-Care-Dataset_Project">Building a Power BI Dashboard<br />
-										with the Healthcare dataset.</a></h2>
-									</header>
-									<a href="https://github.com/ogumbaiyke/Building-a-Power-BI-Dashboard-with-the-Health-Care-Dataset_Project" class="image fit">
-										<img src="images/powerbi_image5.jpg" alt="Power BI Healthcare Dashboard" />
-									</a>
-									<p>The project involves building a complete, insightful Power BI Dashboard based on an open-ended healthcare dataset.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/ogumbaiyke/Building-a-Power-BI-Dashboard-with-the-Health-Care-Dataset_Project" class="button">View Project</a></li>
-									</ul>
-								</article>
-
-								<article>
-									<header>
-										<h2><a href="https://github.com/ogumbaiyke/Testing-Database-Analysis---Project">Testing Database Analysis<br />
-										Capstone Project</a></h2>
-									</header>
-									<a href="https://github.com/ogumbaiyke/Testing-Database-Analysis---Project" class="image fit">
-										<img src="images/testing_db_image6.jpg" alt="Testing Database Analysis Capstone Project" />
-									</a>
-									<p>Capstone database analysis project focused on validating queries, checking data integrity, and summarizing analytical findings.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/ogumbaiyke/Testing-Database-Analysis---Project" class="button">View Project</a></li>
-									</ul>
-								</article>
-							</section>
-
-						<!-- Footer -->
-							<footer>
-								<div class="pagination">
-									<a href="#" class="page active">1</a>
-									<a href="#" class="page">2</a>
-									<a href="#" class="next">Next</a>
-								</div>
-							</footer>
-
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<section class="split contact">
-							<section class="alt">
-								<h3>Address</h3>
-								<p>Abuja, Federal Capital Territory.<br />
-								Nigeria. 23401</p>
-							</section>
-							<section>
-								<h3>Phone</h3>
-								<p><a href="tel:+2347077662406">(+234) 7077 662406</a></p>
-							</section>
-							<section>
-								<h3>Email</h3>
-								<p><a href="mailto:ogumbaiyke@gmail.com">ogumbaiyke@gmail.com</a></p>
-							</section>
-							<section>
-								<h3>Social</h3>
-								<ul class="icons alt">
-									<li><a href="https://x.com/Iam_Ogumba" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="https://github.com/ogumbaiyke" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</section>
-						</section>
-					</footer>
-
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; LEARN</li><li>LIVE - <a href="#">GROW</a></li></ul>
-					</div>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-</html>
+										<h2><a href="
